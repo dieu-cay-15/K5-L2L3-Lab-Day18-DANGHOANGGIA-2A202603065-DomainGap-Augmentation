@@ -1,5 +1,5 @@
 {
-  "note": "So với thu1_mix200, giảm số ảnh mô phỏng từ 200 xuống 100 để giảm tỉ lệ lệch domain và kiểm tra lại AP50 ảnh thật.",
+  "note": "So với thu1, giảm số ảnh mô phỏng từ 200 xuống 100 để giảm nhiễu domain gap và theo dõi lại AP50 person.",
   "real": 1,
   "synth": {"count": 100},
   "augment": {},

@@ -1,0 +1,10 @@
+{
+  "note": "So với thu6_simple, thử đổi phong cách Fourier (style=fda) mượn phổ màu từ real_train sang ảnh synth để giảm domain gap.",
+  "real": 3,
+  "synth": {"count": 90, "night": 0, "rain": 0, "fog": 0, "exclude": "experiments/synth_exclude.txt"},
+  "augment": {"fliplr": 0.5, "hsv_h": 0.015, "hsv_s": 0.4, "hsv_v": 0.4, "scale": 0.3, "translate": 0.1},
+  "offline": {"copies": 1, "apply_to": "synth", "style": "fda"},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

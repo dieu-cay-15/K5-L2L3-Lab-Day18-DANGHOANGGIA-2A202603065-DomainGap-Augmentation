@@ -1,0 +1,10 @@
+{
+  "note": "So với thu2_mix100, lọc chỉ lấy 90 ảnh mô phỏng ban ngày quang đãng và loại 27 ảnh box lỗi bằng synth_exclude.txt.",
+  "real": 1,
+  "synth": {"count": 90, "night": 0, "rain": 0, "fog": 0, "exclude": "experiments/synth_exclude.txt"},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

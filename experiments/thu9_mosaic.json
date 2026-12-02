@@ -1,0 +1,10 @@
+{
+  "note": "So với thu6_simple, bật ghép ảnh nâng cao mosaic=0.8 và mixup=0.1 để thu nhỏ vật thể synth về gần kích thước người đi bộ ảnh thật.",
+  "real": 3,
+  "synth": {"count": 90, "night": 0, "rain": 0, "fog": 0, "exclude": "experiments/synth_exclude.txt"},
+  "augment": {"fliplr": 0.5, "hsv_h": 0.015, "hsv_s": 0.4, "hsv_v": 0.4, "scale": 0.3, "translate": 0.1, "mosaic": 0.8, "mixup": 0.1},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

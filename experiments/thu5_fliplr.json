@@ -1,0 +1,10 @@
+{
+  "note": "So với thu4_real3, chỉ bật augmentation đơn giản fliplr=0.5 để đo riêng tác động của lật ngang.",
+  "real": 3,
+  "synth": {"count": 90, "night": 0, "rain": 0, "fog": 0, "exclude": "experiments/synth_exclude.txt"},
+  "augment": {"fliplr": 0.5},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

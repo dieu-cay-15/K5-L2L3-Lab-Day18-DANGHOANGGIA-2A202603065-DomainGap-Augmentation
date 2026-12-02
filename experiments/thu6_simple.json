@@ -1,0 +1,10 @@
+{
+  "note": "So với thu5_fliplr, thêm biến đổi màu và hình học đơn giản (hsv, scale, translate) để thích nghi ánh sáng và kích thước nhỏ.",
+  "real": 3,
+  "synth": {"count": 90, "night": 0, "rain": 0, "fog": 0, "exclude": "experiments/synth_exclude.txt"},
+  "augment": {"fliplr": 0.5, "hsv_h": 0.015, "hsv_s": 0.4, "hsv_v": 0.4, "scale": 0.3, "translate": 0.1},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
