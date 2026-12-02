@@ -1,0 +1,10 @@
+{
+  "note": "So với thu1_mix200, giảm số ảnh mô phỏng từ 200 xuống 100 để giảm tỉ lệ lệch domain và kiểm tra lại AP50 ảnh thật.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
