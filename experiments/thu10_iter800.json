@@ -1,0 +1,10 @@
+{
+  "note": "So với thu7_paste, tăng iterations từ 400 lên 800 (27 epoch) để mô hình hội tụ kỹ hơn trên dữ liệu có vật thể dán và ảnh thật.",
+  "real": 3,
+  "synth": {"count": 90, "night": 0, "rain": 0, "fog": 0, "exclude": "experiments/synth_exclude.txt"},
+  "augment": {"fliplr": 0.5, "hsv_h": 0.015, "hsv_s": 0.4, "hsv_v": 0.4, "scale": 0.3, "translate": 0.1},
+  "offline": {"copies": 2, "apply_to": "real", "paste_person": 3, "paste_car": 1},
+  "iterations": 800,
+  "imgsz": 480,
+  "freeze": 10
+}

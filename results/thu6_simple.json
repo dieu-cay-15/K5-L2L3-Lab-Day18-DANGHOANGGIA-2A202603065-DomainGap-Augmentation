@@ -1,0 +1,90 @@
+{
+  "name": "thu6_simple",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "So với thu5_fliplr, thêm biến đổi màu và hình học đơn giản (hsv, scale, translate) để thích nghi ánh sáng và kích thước nhỏ.",
+    "real": 3,
+    "synth": {
+      "count": 90,
+      "night": 0,
+      "rain": 0,
+      "fog": 0,
+      "exclude": "experiments/synth_exclude.txt"
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.4,
+      "hsv_v": 0.4,
+      "scale": 0.3,
+      "translate": 0.1
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 90,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 77,
+  "labels": "b1941be28c47",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 25,
+        "tp": 14,
+        "fp": 13,
+        "ap50": 46.3,
+        "recall": 56.0,
+        "precision": 51.9
+      },
+      "car": {
+        "support": 104,
+        "tp": 61,
+        "fp": 8,
+        "ap50": 72.7,
+        "recall": 58.7,
+        "precision": 88.4
+      },
+      "all": {
+        "support": 129,
+        "tp": 75,
+        "fp": 21,
+        "ap50": 59.5,
+        "recall": 58.1,
+        "precision": 78.1
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.2,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 0,
+        "ap50": 99.8,
+        "recall": 95.5,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 1,
+        "ap50": 99.5,
+        "recall": 95.8,
+        "precision": 97.9
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "note": "So với thu8_fda, đổi style từ fda sang hist (histogram matching) trên ảnh synth để chỉnh tương phản/màu mà không tạo quầng sáng nhiễu.",
+  "real": 3,
+  "synth": {"count": 90, "night": 0, "rain": 0, "fog": 0, "exclude": "experiments/synth_exclude.txt"},
+  "augment": {"fliplr": 0.5, "hsv_h": 0.015, "hsv_s": 0.4, "hsv_v": 0.4, "scale": 0.3, "translate": 0.1},
+  "offline": {"copies": 1, "apply_to": "synth", "style": "hist"},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

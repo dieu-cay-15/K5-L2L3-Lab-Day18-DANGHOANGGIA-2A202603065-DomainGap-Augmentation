@@ -1,0 +1,10 @@
+{
+  "note": "So với thu11_imgsz640, giảm freeze từ 10 xuống 0 để mở khóa toàn bộ backbone thích nghi đặc trưng ánh sáng thật và vật thể nhỏ.",
+  "real": 3,
+  "synth": {"count": 90, "night": 0, "rain": 0, "fog": 0, "exclude": "experiments/synth_exclude.txt"},
+  "augment": {"fliplr": 0.5, "hsv_h": 0.015, "hsv_s": 0.4, "hsv_v": 0.4, "scale": 0.3, "translate": 0.1},
+  "offline": {"copies": 2, "apply_to": "real", "paste_person": 3, "paste_car": 1},
+  "iterations": 800,
+  "imgsz": 640,
+  "freeze": 0
+}

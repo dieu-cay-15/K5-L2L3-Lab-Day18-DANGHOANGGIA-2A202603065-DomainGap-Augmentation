@@ -1,0 +1,83 @@
+{
+  "name": "thu3_day_clean",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "So với thu2_mix100, lọc chỉ lấy 90 ảnh mô phỏng ban ngày quang đãng và loại 27 ảnh box lỗi bằng synth_exclude.txt.",
+    "real": 1,
+    "synth": {
+      "count": 90,
+      "night": 0,
+      "rain": 0,
+      "fog": 0,
+      "exclude": "experiments/synth_exclude.txt"
+    },
+    "augment": {},
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 90,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 76,
+  "labels": "b1941be28c47",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 25,
+        "tp": 5,
+        "fp": 7,
+        "ap50": 31.8,
+        "recall": 20.0,
+        "precision": 41.7
+      },
+      "car": {
+        "support": 104,
+        "tp": 66,
+        "fp": 17,
+        "ap50": 70.9,
+        "recall": 63.5,
+        "precision": 79.5
+      },
+      "all": {
+        "support": 129,
+        "tp": 71,
+        "fp": 24,
+        "ap50": 51.4,
+        "recall": 55.0,
+        "precision": 74.7
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.5,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 0,
+        "ap50": 99.5,
+        "recall": 95.5,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 1,
+        "ap50": 99.5,
+        "recall": 95.8,
+        "precision": 97.9
+      }
+    }
+  }
+}

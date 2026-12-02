@@ -1,0 +1,85 @@
+{
+  "name": "thu5_fliplr",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "So với thu4_real3, chỉ bật augmentation đơn giản fliplr=0.5 để đo riêng tác động của lật ngang.",
+    "real": 3,
+    "synth": {
+      "count": 90,
+      "night": 0,
+      "rain": 0,
+      "fog": 0,
+      "exclude": "experiments/synth_exclude.txt"
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 90,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 75,
+  "labels": "b1941be28c47",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 25,
+        "tp": 11,
+        "fp": 9,
+        "ap50": 36.6,
+        "recall": 44.0,
+        "precision": 55.0
+      },
+      "car": {
+        "support": 104,
+        "tp": 65,
+        "fp": 12,
+        "ap50": 68.9,
+        "recall": 62.5,
+        "precision": 84.4
+      },
+      "all": {
+        "support": 129,
+        "tp": 76,
+        "fp": 21,
+        "ap50": 52.8,
+        "recall": 58.9,
+        "precision": 78.4
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.7,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 97.9,
+        "precision": 97.9
+      }
+    }
+  }
+}
