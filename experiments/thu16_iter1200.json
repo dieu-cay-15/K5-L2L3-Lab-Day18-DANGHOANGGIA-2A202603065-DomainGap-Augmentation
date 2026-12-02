@@ -1,0 +1,10 @@
+{
+  "note": "So với thu11_imgsz640, tăng iterations từ 800 lên 1200 (40 epoch) để kiểm tra xem mô hình còn cải thiện thêm ở độ phân giải 640 không.",
+  "real": 3,
+  "synth": {"count": 90, "night": 0, "rain": 0, "fog": 0, "exclude": "experiments/synth_exclude.txt"},
+  "augment": {"fliplr": 0.5, "hsv_h": 0.015, "hsv_s": 0.4, "hsv_v": 0.4, "scale": 0.3, "translate": 0.1},
+  "offline": {"copies": 2, "apply_to": "real", "paste_person": 3, "paste_car": 1},
+  "iterations": 1200,
+  "imgsz": 640,
+  "freeze": 10
+}

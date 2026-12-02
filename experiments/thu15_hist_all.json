@@ -1,0 +1,10 @@
+{
+  "note": "So với thu14_paste_all, bật thêm style=hist để đồng bộ phân bố màu và tương phản của cả ảnh synth theo real_train.",
+  "real": 3,
+  "synth": {"count": 90, "night": 0, "rain": 0, "fog": 0, "exclude": "experiments/synth_exclude.txt"},
+  "augment": {"fliplr": 0.5, "hsv_h": 0.015, "hsv_s": 0.4, "hsv_v": 0.4, "scale": 0.3, "translate": 0.1},
+  "offline": {"copies": 2, "apply_to": "all", "style": "hist", "paste_person": 3, "paste_car": 1},
+  "iterations": 800,
+  "imgsz": 640,
+  "freeze": 10
+}
