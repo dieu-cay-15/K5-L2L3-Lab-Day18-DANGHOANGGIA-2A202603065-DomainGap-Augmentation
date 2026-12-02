@@ -1,0 +1,95 @@
+{
+  "name": "thu14_paste_all",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "So với thu11_imgsz640, đổi offline.apply_to từ real sang all để dán thêm vật thể nhỏ lên cả ảnh mô phỏng.",
+    "real": 3,
+    "synth": {
+      "count": 90,
+      "night": 0,
+      "rain": 0,
+      "fog": 0,
+      "exclude": "experiments/synth_exclude.txt"
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.4,
+      "hsv_v": 0.4,
+      "scale": 0.3,
+      "translate": 0.1
+    },
+    "offline": {
+      "copies": 2,
+      "apply_to": "all",
+      "paste_person": 3,
+      "paste_car": 1
+    },
+    "iterations": 800,
+    "imgsz": 640,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 90,
+    "augmented": 240
+  },
+  "device": "0",
+  "train_seconds": 146,
+  "labels": "b1941be28c47",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 25,
+        "tp": 16,
+        "fp": 23,
+        "ap50": 50.0,
+        "recall": 64.0,
+        "precision": 41.0
+      },
+      "car": {
+        "support": 104,
+        "tp": 80,
+        "fp": 10,
+        "ap50": 86.0,
+        "recall": 76.9,
+        "precision": 88.9
+      },
+      "all": {
+        "support": 129,
+        "tp": 96,
+        "fp": 33,
+        "ap50": 68.0,
+        "recall": 74.4,
+        "precision": 74.4
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 2,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 92.9
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 1,
+        "ap50": 99.6,
+        "recall": 95.5,
+        "precision": 95.5
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 3,
+        "ap50": 99.8,
+        "recall": 97.9,
+        "precision": 94.0
+      }
+    }
+  }
+}
